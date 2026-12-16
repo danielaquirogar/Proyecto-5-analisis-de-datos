@@ -1,4 +1,4 @@
-# Dashboard operacional de citas médicas ambulatorias.
+# Proyecto 5: Dashboard operacional de citas médicas ambulatorias.
 
 Dashboard de 4 páginas en Power BI para monitorear la inasistencia a citas médicas, entender qué factores se asocian a ella y priorizar dónde actuar. l Fuente: dataset público correspondiente al sistema de salud de Brasil del 2016. Incluye indicadores de gestión, alertas frente a una meta y recomendaciones de mejora.
 
